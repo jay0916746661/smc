@@ -1,3 +1,29 @@
+# SMC 跨市場行情面板
+
+> 📘 中文說明書（2026-11-28 整理）｜狀態：🟡 7 月後沒更新
+> 全部 29 個 repo 的總表與封存建議：[repo 地圖](https://github.com/jay0916746661/jimframe-site/blob/main/docs/repo地圖與封存建議.md)
+
+## 這是什麼
+用 Smart Money Concept 看盤的面板原型：美股、台股、加密幣同時掃描，TradingView 即時 K 線、SMC 標記（Liquidity、BOS、OB…）、白話解釋、派網部位。單檔 `smc-market-dashboard.html`。
+
+## 怎麼用／怎麼改
+瀏覽器直接開 HTML。持倉資料寫在檔案裡，要更新就改那一段。
+
+## 要注意
+TradingView 元件載不出來通常是網路或廣告阻擋器。**這是學習工具，不是投資建議。**
+
+### 怎麼修（不用 Claude 也做得到）
+1. 小改字：在 GitHub 網頁打開檔案 → 右上角鉛筆 ✏️ → 改完按 Commit changes。
+2. 大改：用 Antigravity（Gemini）開這個 repo，第一句貼：「先讀 README.md，照裡面的說明改，改完給我分支名＋PR 連結，不要直接改 main。」
+3. 改壞了：GitHub 網頁 → Commits → 找到改壞前那一版 → 點 `<>` 看舊檔，複製回來。**不要刪 repo、不要 force push。**
+
+## 封存建議（只是建議，沒有動任何東西）
+可封存（如果已改用派網／券商 App 看盤）。
+
+---
+
+## 原本的 README（保留原文）
+
 # SMC Market Dashboard
 
 一個用 Smart Money Concept 架構設計的跨市場行情追蹤面板原型。
